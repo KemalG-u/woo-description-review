@@ -24,7 +24,7 @@
   let product;
   let state;
   const reply = (status, body) => new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json' } });
-  const count = (text) => (text.trim() ? text.trim().split(/\s+/).length : 0);
+  const count = (text) => (text.match(/[\p{L}\p{N}]+(?:[.,'’-][\p{L}\p{N}]+)*/gu) || []).length;
   const notRecorded = (what) => reply(400, { code: 'replay', message: `${what} is not part of this recording. Open the live shop admin to try it.` });
 
   // Same layout rules as the plugin: blank line = paragraph, "- " = list item.

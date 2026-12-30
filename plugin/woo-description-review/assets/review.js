@@ -31,7 +31,8 @@
 		return node;
 	}
 
-	const words = ( text ) => ( text.trim() ? text.trim().split( /\s+/ ).length : 0 );
+	// Same rule as WDR_Text::words(), so both columns agree and list dashes are not words.
+	const words = ( text ) => ( text.match( /[\p{L}\p{N}]+(?:[.,'’-][\p{L}\p{N}]+)*/gu ) || [] ).length;
 	const countLabel = ( n ) => n + ( n === 1 ? ' word' : ' words' );
 
 	/* The WordPress description editor above the box. */
@@ -80,6 +81,7 @@
 			mce.setContent( window.switchEditors ? window.switchEditors.wpautop( html ) : html );
 			mce.setDirty( false );
 			mce.undoManager.clear();
+			mce.nodeChanged(); // Refreshes the word count below the editor.
 		}
 		editorTouched = false;
 		return true;
@@ -222,7 +224,7 @@
 		}
 		run( 'restore', async () => {
 			return publish( await call( 'POST', '/restore', { live_hash: state.live.hash } ) );
-		}, { text: 'Restored. Your store shows the earlier description again.', focus: '.wdr-restore' } );
+		}, { text: 'Switched. Your store shows the other version now, and this one is kept.', focus: '.wdr-restore' } );
 	};
 	const discard = () => run( 'discard', () => call( 'DELETE', '/draft' ), {
 		text: 'Draft discarded. Nothing changed in your store.',
