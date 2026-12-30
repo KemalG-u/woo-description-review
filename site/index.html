@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Description review for WooCommerce</title>
+<meta name="description" content="Generate a product description from your WooCommerce data, compare it with the current one, and publish only when you accept it.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%2317352f'/%3E%3Cpath d='M4 8.5l2.5 2.5L12 5' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="review.css">
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>New product descriptions, published only when you say so</h1>
+    <p>A WooCommerce plugin that drafts a description from your product data and puts it next to the current one. Your store does not change until you accept.</p>
+  </div>
+  <div class="open">
+    <a class="cta" id="live" href="https://playground.wordpress.net/?blueprint-url=https://kemalg-u.github.io/woo-description-review/blueprint.json" target="_blank" rel="noopener">Open the live shop admin</a>
+    <p>Real WordPress in your browser. No sign-up, about a minute to start.</p>
+  </div>
+</header>
+
+<main>
+  <div class="label" role="note">
+    <strong>Demo, fictional data.</strong>
+    <span>The drafts are recorded output from a real run of the plugin. Editing and publishing are simulated on this page. No AI model is connected.</span>
+  </div>
+
+  <div class="picker" role="group" aria-label="Product">
+    <button type="button" data-slug="linen-apron" aria-pressed="true">Washed Linen Apron</button>
+    <button type="button" data-slug="stoneware-mug" aria-pressed="false">Speckled Stoneware Mug</button>
+    <button type="button" data-slug="desk-tray" aria-pressed="false">Desk Tray, missing data</button>
+  </div>
+
+  <div class="stage">
+    <section aria-labelledby="admin-title">
+      <h2 id="admin-title">What the shop manager sees</h2>
+      <div id="wdr-app"><p class="loading">Loading the recorded run…</p></div>
+    </section>
+    <section aria-labelledby="shop-title" class="shop">
+      <h2 id="shop-title">What shoppers see</h2>
+      <article class="product">
+        <div class="picture" id="picture" aria-hidden="true"></div>
+        <h3 id="product-name"></h3>
+        <p class="price" id="product-price"></p>
+        <div id="product-text" aria-live="polite"></div>
+      </article>
+    </section>
+  </div>
+
+  <section class="cases" aria-labelledby="cases-title">
+    <h2 id="cases-title">When something goes wrong</h2>
+    <dl>
+      <div><dt>The product has almost no data</dt><dd>No draft is written. The box says what to add. Try the Desk Tray.</dd></div>
+      <div><dt>A number is not in the product data</dt><dd>The box warns you before you publish. In the live shop, type “500 ml” into the mug draft.</dd></div>
+      <div><dt>OpenAI refuses the key, hits a limit or times out</dt><dd>You get a plain message and the live description stays as it was. Tested against a fake API server.</dd></div>
+      <div><dt>Someone else edited the description meanwhile</dt><dd>Accepting stops instead of overwriting their text.</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer>
+  <a href="https://github.com/KemalG-u/woo-description-review">Source code and tests on GitHub</a>
+  <a href="woo-description-review.zip">Download the plugin (zip)</a>
+  <span>GPL-2.0-or-later. Not affiliated with WooCommerce or OpenAI.</span>
+</footer>
+<script src="replay.js" defer></script>
+</body>
+</html>

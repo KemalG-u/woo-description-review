@@ -1,0 +1,615 @@
+{
+ "recorded_at": "2026-12-30T00:49:55.429Z",
+ "products": {
+  "linen-apron": {
+   "name": "Washed Linen Apron",
+   "start": {
+    "mode": "demo",
+    "model": null,
+    "live": {
+     "html": "Apron. Linen. Good quality, nice for cooking. Has pockets. Order now!!",
+     "text": "Apron. Linen. Good quality, nice for cooking. Has pockets. Order now!!",
+     "words": 11,
+     "hash": "0d3945cac5fd98a3ec701713b978a1c37b80411ceb73dd9696200f1918ff069d"
+    },
+    "draft": null,
+    "previous": null,
+    "facts": [
+     {
+      "label": "Name",
+      "value": "Washed Linen Apron"
+     },
+     {
+      "label": "Price",
+      "value": "48 USD"
+     },
+     {
+      "label": "Categories",
+      "value": "Kitchen"
+     },
+     {
+      "label": "Material",
+      "value": "100% washed linen"
+     },
+     {
+      "label": "Color",
+      "value": "Oat, Moss"
+     },
+     {
+      "label": "Pockets",
+      "value": "2 front pockets"
+     },
+     {
+      "label": "Size",
+      "value": "70 x 85 cm"
+     },
+     {
+      "label": "Care",
+      "value": "Machine wash at 30 C"
+     }
+    ],
+    "enough": true
+   },
+   "revisions": {
+    "The Washed Linen Apron is made of 100% washed linen and comes in Oat or Moss. It has 2 front pockets and measures 70 x 85 cm.\n\nMachine wash at 30 C.": {
+     "shorter": {
+      "draft": {
+       "source": "demo",
+       "text": "Washed Linen Apron. 100% washed linen. Oat, Moss. 2 front pockets.",
+       "warnings": [],
+       "revision": 61532012,
+       "words": 11
+      }
+     },
+     "longer": {
+      "draft": {
+       "source": "demo",
+       "text": "The Washed Linen Apron is made of 100% washed linen and comes in Oat or Moss. It has 2 front pockets and measures 70 x 85 cm.\n\nMachine wash at 30 C.\n\nYou will find it under Kitchen. Price: 48 USD.",
+       "warnings": [],
+       "revision": 61532013,
+       "words": 41
+      }
+     },
+     "bullet points": {
+      "draft": {
+       "source": "demo",
+       "text": "- Material: 100% washed linen\n- Color: Oat, Moss\n- Pockets: 2 front pockets\n- Size: 70 x 85 cm\n- Care: Machine wash at 30 C",
+       "warnings": [],
+       "revision": 61532014,
+       "words": 22
+      }
+     },
+     "plainer": {
+      "draft": {
+       "source": "demo",
+       "text": "Washed Linen Apron. Material: 100% washed linen. Color: Oat, Moss. Pockets: 2 front pockets. Size: 70 x 85 cm. Care: Machine wash at 30 C.",
+       "warnings": [],
+       "revision": 61532015,
+       "words": 25
+      }
+     }
+    },
+    "Washed Linen Apron. 100% washed linen. Oat, Moss. 2 front pockets.": {
+     "shorter": {
+      "draft": {
+       "source": "demo",
+       "text": "Washed Linen Apron. 100% washed linen.",
+       "warnings": [],
+       "revision": 61532016,
+       "words": 6
+      }
+     },
+     "longer": {
+      "draft": {
+       "source": "demo",
+       "text": "The Washed Linen Apron is made of 100% washed linen and comes in Oat or Moss. It has 2 front pockets and measures 70 x 85 cm.\n\nMachine wash at 30 C.\n\nYou will find it under Kitchen. Price: 48 USD.",
+       "warnings": [],
+       "revision": 61532017,
+       "words": 41
+      }
+     },
+     "bullet points": {
+      "draft": {
+       "source": "demo",
+       "text": "- Material: 100% washed linen\n- Color: Oat, Moss\n- Pockets: 2 front pockets\n- Size: 70 x 85 cm\n- Care: Machine wash at 30 C",
+       "warnings": [],
+       "revision": 61532018,
+       "words": 22
+      }
+     },
+     "plainer": {
+      "draft": {
+       "source": "demo",
+       "text": "Washed Linen Apron. Material: 100% washed linen. Color: Oat, Moss. Pockets: 2 front pockets. Size: 70 x 85 cm. Care: Machine wash at 30 C.",
+       "warnings": [],
+       "revision": 61532019,
+       "words": 25
+      }
+     }
+    },
+    "The Washed Linen Apron is made of 100% washed linen and comes in Oat or Moss. It has 2 front pockets and measures 70 x 85 cm.\n\nMachine wash at 30 C.\n\nYou will find it under Kitchen. Price: 48 USD.": {
+     "shorter": {
+      "draft": {
+       "source": "demo",
+       "text": "Washed Linen Apron. 100% washed linen. Oat, Moss. 2 front pockets.",
+       "warnings": [],
+       "revision": 61532020,
+       "words": 11
+      }
+     },
+     "longer": {
+      "error": {
+       "code": "wdr_longest",
+       "message": "No more product details are available. Add an attribute or edit the draft by hand.",
+       "data": {
+        "status": 409
+       }
+      }
+     },
+     "bullet points": {
+      "draft": {
+       "source": "demo",
+       "text": "- Material: 100% washed linen\n- Color: Oat, Moss\n- Pockets: 2 front pockets\n- Size: 70 x 85 cm\n- Care: Machine wash at 30 C",
+       "warnings": [],
+       "revision": 61532021,
+       "words": 22
+      }
+     },
+     "plainer": {
+      "draft": {
+       "source": "demo",
+       "text": "Washed Linen Apron. Material: 100% washed linen. Color: Oat, Moss. Pockets: 2 front pockets. Size: 70 x 85 cm. Care: Machine wash at 30 C.",
+       "warnings": [],
+       "revision": 61532022,
+       "words": 25
+      }
+     }
+    },
+    "- Material: 100% washed linen\n- Color: Oat, Moss\n- Pockets: 2 front pockets\n- Size: 70 x 85 cm\n- Care: Machine wash at 30 C": {
+     "shorter": {
+      "draft": {
+       "source": "demo",
+       "text": "Washed Linen Apron. 100% washed linen. Oat, Moss. 2 front pockets.",
+       "warnings": [],
+       "revision": 61532023,
+       "words": 11
+      }
+     },
+     "longer": {
+      "draft": {
+       "source": "demo",
+       "text": "The Washed Linen Apron is made of 100% washed linen and comes in Oat or Moss. It has 2 front pockets and measures 70 x 85 cm.\n\nMachine wash at 30 C.\n\nYou will find it under Kitchen. Price: 48 USD.",
+       "warnings": [],
+       "revision": 61532024,
+       "words": 41
+      }
+     },
+     "bullet points": {
+      "draft": {
+       "source": "demo",
+       "text": "- Material: 100% washed linen\n- Color: Oat, Moss\n- Pockets: 2 front pockets\n- Size: 70 x 85 cm\n- Care: Machine wash at 30 C",
+       "warnings": [],
+       "revision": 61532025,
+       "words": 22
+      }
+     },
+     "plainer": {
+      "draft": {
+       "source": "demo",
+       "text": "Washed Linen Apron. Material: 100% washed linen. Color: Oat, Moss. Pockets: 2 front pockets. Size: 70 x 85 cm. Care: Machine wash at 30 C.",
+       "warnings": [],
+       "revision": 61532026,
+       "words": 25
+      }
+     }
+    },
+    "Washed Linen Apron. Material: 100% washed linen. Color: Oat, Moss. Pockets: 2 front pockets. Size: 70 x 85 cm. Care: Machine wash at 30 C.": {
+     "shorter": {
+      "draft": {
+       "source": "demo",
+       "text": "Washed Linen Apron. 100% washed linen. Oat, Moss. 2 front pockets.",
+       "warnings": [],
+       "revision": 61532027,
+       "words": 11
+      }
+     },
+     "longer": {
+      "draft": {
+       "source": "demo",
+       "text": "The Washed Linen Apron is made of 100% washed linen and comes in Oat or Moss. It has 2 front pockets and measures 70 x 85 cm.\n\nMachine wash at 30 C.\n\nYou will find it under Kitchen. Price: 48 USD.",
+       "warnings": [],
+       "revision": 61532028,
+       "words": 41
+      }
+     },
+     "bullet points": {
+      "draft": {
+       "source": "demo",
+       "text": "- Material: 100% washed linen\n- Color: Oat, Moss\n- Pockets: 2 front pockets\n- Size: 70 x 85 cm\n- Care: Machine wash at 30 C",
+       "warnings": [],
+       "revision": 61532029,
+       "words": 22
+      }
+     },
+     "plainer": {
+      "draft": {
+       "source": "demo",
+       "text": "Washed Linen Apron. Material: 100% washed linen. Color: Oat, Moss. Pockets: 2 front pockets. Size: 70 x 85 cm. Care: Machine wash at 30 C.",
+       "warnings": [],
+       "revision": 61532030,
+       "words": 25
+      }
+     }
+    },
+    "Washed Linen Apron. 100% washed linen.": {
+     "shorter": {
+      "error": {
+       "code": "wdr_shortest",
+       "message": "This is already the shortest demo version. Edit the draft by hand to shorten it further.",
+       "data": {
+        "status": 409
+       }
+      }
+     },
+     "longer": {
+      "draft": {
+       "source": "demo",
+       "text": "The Washed Linen Apron is made of 100% washed linen and comes in Oat or Moss. It has 2 front pockets and measures 70 x 85 cm.\n\nMachine wash at 30 C.\n\nYou will find it under Kitchen. Price: 48 USD.",
+       "warnings": [],
+       "revision": 61532031,
+       "words": 41
+      }
+     },
+     "bullet points": {
+      "draft": {
+       "source": "demo",
+       "text": "- Material: 100% washed linen\n- Color: Oat, Moss\n- Pockets: 2 front pockets\n- Size: 70 x 85 cm\n- Care: Machine wash at 30 C",
+       "warnings": [],
+       "revision": 61532032,
+       "words": 22
+      }
+     },
+     "plainer": {
+      "draft": {
+       "source": "demo",
+       "text": "Washed Linen Apron. Material: 100% washed linen. Color: Oat, Moss. Pockets: 2 front pockets. Size: 70 x 85 cm. Care: Machine wash at 30 C.",
+       "warnings": [],
+       "revision": 61532033,
+       "words": 25
+      }
+     }
+    }
+   },
+   "generate": {
+    "draft": {
+     "source": "demo",
+     "text": "The Washed Linen Apron is made of 100% washed linen and comes in Oat or Moss. It has 2 front pockets and measures 70 x 85 cm.\n\nMachine wash at 30 C.",
+     "warnings": [],
+     "revision": 61532011,
+     "words": 32
+    }
+   }
+  },
+  "stoneware-mug": {
+   "name": "Speckled Stoneware Mug",
+   "start": {
+    "mode": "demo",
+    "model": null,
+    "live": {
+     "html": "mug, 350ml",
+     "text": "mug, 350ml",
+     "words": 2,
+     "hash": "fa20322a4912f865b29e9c09766d8fdfe5619349b5e99584be11214627a16fed"
+    },
+    "draft": null,
+    "previous": null,
+    "facts": [
+     {
+      "label": "Name",
+      "value": "Speckled Stoneware Mug"
+     },
+     {
+      "label": "Price",
+      "value": "22 USD"
+     },
+     {
+      "label": "Categories",
+      "value": "Tableware"
+     },
+     {
+      "label": "Material",
+      "value": "Glazed stoneware"
+     },
+     {
+      "label": "Capacity",
+      "value": "350 ml"
+     },
+     {
+      "label": "Color",
+      "value": "Sand, Slate"
+     },
+     {
+      "label": "Care",
+      "value": "Dishwasher safe"
+     }
+    ],
+    "enough": true
+   },
+   "revisions": {
+    "The Speckled Stoneware Mug is made of glazed stoneware and comes in Sand or Slate. It holds 350 ml.\n\nDishwasher safe.": {
+     "shorter": {
+      "draft": {
+       "source": "demo",
+       "text": "Speckled Stoneware Mug. Glazed stoneware. 350 ml. Sand, Slate.",
+       "warnings": [],
+       "revision": 440162456,
+       "words": 9
+      }
+     },
+     "longer": {
+      "draft": {
+       "source": "demo",
+       "text": "The Speckled Stoneware Mug is made of glazed stoneware and comes in Sand or Slate. It holds 350 ml.\n\nDishwasher safe.\n\nYou will find it under Tableware. Price: 22 USD.",
+       "warnings": [],
+       "revision": 440162457,
+       "words": 30
+      }
+     },
+     "bullet points": {
+      "draft": {
+       "source": "demo",
+       "text": "- Material: Glazed stoneware\n- Capacity: 350 ml\n- Color: Sand, Slate\n- Care: Dishwasher safe",
+       "warnings": [],
+       "revision": 440162458,
+       "words": 12
+      }
+     },
+     "plainer": {
+      "draft": {
+       "source": "demo",
+       "text": "Speckled Stoneware Mug. Material: Glazed stoneware. Capacity: 350 ml. Color: Sand, Slate. Care: Dishwasher safe.",
+       "warnings": [],
+       "revision": 440162459,
+       "words": 15
+      }
+     }
+    },
+    "Speckled Stoneware Mug. Glazed stoneware. 350 ml. Sand, Slate.": {
+     "shorter": {
+      "draft": {
+       "source": "demo",
+       "text": "Speckled Stoneware Mug. Glazed stoneware.",
+       "warnings": [],
+       "revision": 440162460,
+       "words": 5
+      }
+     },
+     "longer": {
+      "draft": {
+       "source": "demo",
+       "text": "The Speckled Stoneware Mug is made of glazed stoneware and comes in Sand or Slate. It holds 350 ml.\n\nDishwasher safe.\n\nYou will find it under Tableware. Price: 22 USD.",
+       "warnings": [],
+       "revision": 440162461,
+       "words": 30
+      }
+     },
+     "bullet points": {
+      "draft": {
+       "source": "demo",
+       "text": "- Material: Glazed stoneware\n- Capacity: 350 ml\n- Color: Sand, Slate\n- Care: Dishwasher safe",
+       "warnings": [],
+       "revision": 440162462,
+       "words": 12
+      }
+     },
+     "plainer": {
+      "draft": {
+       "source": "demo",
+       "text": "Speckled Stoneware Mug. Material: Glazed stoneware. Capacity: 350 ml. Color: Sand, Slate. Care: Dishwasher safe.",
+       "warnings": [],
+       "revision": 440162463,
+       "words": 15
+      }
+     }
+    },
+    "The Speckled Stoneware Mug is made of glazed stoneware and comes in Sand or Slate. It holds 350 ml.\n\nDishwasher safe.\n\nYou will find it under Tableware. Price: 22 USD.": {
+     "shorter": {
+      "draft": {
+       "source": "demo",
+       "text": "Speckled Stoneware Mug. Glazed stoneware. 350 ml. Sand, Slate.",
+       "warnings": [],
+       "revision": 440162464,
+       "words": 9
+      }
+     },
+     "longer": {
+      "error": {
+       "code": "wdr_longest",
+       "message": "No more product details are available. Add an attribute or edit the draft by hand.",
+       "data": {
+        "status": 409
+       }
+      }
+     },
+     "bullet points": {
+      "draft": {
+       "source": "demo",
+       "text": "- Material: Glazed stoneware\n- Capacity: 350 ml\n- Color: Sand, Slate\n- Care: Dishwasher safe",
+       "warnings": [],
+       "revision": 440162465,
+       "words": 12
+      }
+     },
+     "plainer": {
+      "draft": {
+       "source": "demo",
+       "text": "Speckled Stoneware Mug. Material: Glazed stoneware. Capacity: 350 ml. Color: Sand, Slate. Care: Dishwasher safe.",
+       "warnings": [],
+       "revision": 440162466,
+       "words": 15
+      }
+     }
+    },
+    "- Material: Glazed stoneware\n- Capacity: 350 ml\n- Color: Sand, Slate\n- Care: Dishwasher safe": {
+     "shorter": {
+      "draft": {
+       "source": "demo",
+       "text": "Speckled Stoneware Mug. Glazed stoneware. 350 ml. Sand, Slate.",
+       "warnings": [],
+       "revision": 440162467,
+       "words": 9
+      }
+     },
+     "longer": {
+      "draft": {
+       "source": "demo",
+       "text": "The Speckled Stoneware Mug is made of glazed stoneware and comes in Sand or Slate. It holds 350 ml.\n\nDishwasher safe.\n\nYou will find it under Tableware. Price: 22 USD.",
+       "warnings": [],
+       "revision": 440162468,
+       "words": 30
+      }
+     },
+     "bullet points": {
+      "draft": {
+       "source": "demo",
+       "text": "- Material: Glazed stoneware\n- Capacity: 350 ml\n- Color: Sand, Slate\n- Care: Dishwasher safe",
+       "warnings": [],
+       "revision": 440162469,
+       "words": 12
+      }
+     },
+     "plainer": {
+      "draft": {
+       "source": "demo",
+       "text": "Speckled Stoneware Mug. Material: Glazed stoneware. Capacity: 350 ml. Color: Sand, Slate. Care: Dishwasher safe.",
+       "warnings": [],
+       "revision": 440162470,
+       "words": 15
+      }
+     }
+    },
+    "Speckled Stoneware Mug. Material: Glazed stoneware. Capacity: 350 ml. Color: Sand, Slate. Care: Dishwasher safe.": {
+     "shorter": {
+      "draft": {
+       "source": "demo",
+       "text": "Speckled Stoneware Mug. Glazed stoneware. 350 ml. Sand, Slate.",
+       "warnings": [],
+       "revision": 440162471,
+       "words": 9
+      }
+     },
+     "longer": {
+      "draft": {
+       "source": "demo",
+       "text": "The Speckled Stoneware Mug is made of glazed stoneware and comes in Sand or Slate. It holds 350 ml.\n\nDishwasher safe.\n\nYou will find it under Tableware. Price: 22 USD.",
+       "warnings": [],
+       "revision": 440162472,
+       "words": 30
+      }
+     },
+     "bullet points": {
+      "draft": {
+       "source": "demo",
+       "text": "- Material: Glazed stoneware\n- Capacity: 350 ml\n- Color: Sand, Slate\n- Care: Dishwasher safe",
+       "warnings": [],
+       "revision": 440162473,
+       "words": 12
+      }
+     },
+     "plainer": {
+      "draft": {
+       "source": "demo",
+       "text": "Speckled Stoneware Mug. Material: Glazed stoneware. Capacity: 350 ml. Color: Sand, Slate. Care: Dishwasher safe.",
+       "warnings": [],
+       "revision": 440162474,
+       "words": 15
+      }
+     }
+    },
+    "Speckled Stoneware Mug. Glazed stoneware.": {
+     "shorter": {
+      "error": {
+       "code": "wdr_shortest",
+       "message": "This is already the shortest demo version. Edit the draft by hand to shorten it further.",
+       "data": {
+        "status": 409
+       }
+      }
+     },
+     "longer": {
+      "draft": {
+       "source": "demo",
+       "text": "The Speckled Stoneware Mug is made of glazed stoneware and comes in Sand or Slate. It holds 350 ml.\n\nDishwasher safe.\n\nYou will find it under Tableware. Price: 22 USD.",
+       "warnings": [],
+       "revision": 440162475,
+       "words": 30
+      }
+     },
+     "bullet points": {
+      "draft": {
+       "source": "demo",
+       "text": "- Material: Glazed stoneware\n- Capacity: 350 ml\n- Color: Sand, Slate\n- Care: Dishwasher safe",
+       "warnings": [],
+       "revision": 440162476,
+       "words": 12
+      }
+     },
+     "plainer": {
+      "draft": {
+       "source": "demo",
+       "text": "Speckled Stoneware Mug. Material: Glazed stoneware. Capacity: 350 ml. Color: Sand, Slate. Care: Dishwasher safe.",
+       "warnings": [],
+       "revision": 440162477,
+       "words": 15
+      }
+     }
+    }
+   },
+   "generate": {
+    "draft": {
+     "source": "demo",
+     "text": "The Speckled Stoneware Mug is made of glazed stoneware and comes in Sand or Slate. It holds 350 ml.\n\nDishwasher safe.",
+     "warnings": [],
+     "revision": 440162455,
+     "words": 21
+    }
+   }
+  },
+  "desk-tray": {
+   "name": "Desk Tray",
+   "start": {
+    "mode": "demo",
+    "model": null,
+    "live": {
+     "html": "New product, text to follow.",
+     "text": "New product, text to follow.",
+     "words": 5,
+     "hash": "551ded3950bd81c6a84cb7f0f83f1cfa61f539a21f7fc0d6c579bba8dee9c953"
+    },
+    "draft": null,
+    "previous": null,
+    "facts": [
+     {
+      "label": "Name",
+      "value": "Desk Tray"
+     },
+     {
+      "label": "Price",
+      "value": "35 USD"
+     }
+    ],
+    "enough": false
+   },
+   "revisions": {},
+   "generate": {
+    "error": {
+     "code": "wdr_not_enough_data",
+     "message": "Add a category or an attribute such as material or size, then update the product and try again.",
+     "data": {
+      "status": 422
+     }
+    }
+   }
+  }
+ }
+}
