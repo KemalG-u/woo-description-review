@@ -4,6 +4,8 @@ import { writeFileSync } from 'node:fs';
 
 const base = process.env.SHOP_URL || 'http://127.0.0.1:9400';
 const REQUESTS = ['shorter', 'longer', 'bullet points', 'plainer'];
+// One wrong fact per product, for the "slip a mistake past it" step on the page.
+const MISTAKES = { 'linen-apron': ['30 C', '90 C'], 'stoneware-mug': ['350 ml', '500 ml'] };
 const jar = new Map();
 
 async function http(path, options = {}) {
@@ -64,6 +66,18 @@ for (const slug of ['linen-apron', 'stoneware-mug', 'desk-tray']) {
       }
       entry.revisions[text][instruction] = answer.error ? answer : { draft: answer.data.draft };
     }
+  }
+  if (MISTAKES[slug]) {
+    const text = first.data.draft.text.replace(...MISTAKES[slug]);
+    const checked = await api('POST', `${url}/draft`, { text, revision });
+    if (!checked.data.draft.warnings.length) throw new Error('The mistake was not noticed.');
+    entry.mistake = { text, warnings: checked.data.draft.warnings };
+    // A colleague edits the product while the draft is open, then the draft is accepted.
+    const raw = (await api('GET', `/wp-json/wp/v2/product/${post.id}?context=edit`)).data.content.raw;
+    await api('POST', `/wp-json/wp/v2/product/${post.id}`, { content: 'Edited by a colleague.' });
+    entry.conflict = await api('POST', `${url}/accept`, { text, revision: checked.data.draft.revision });
+    await api('POST', `/wp-json/wp/v2/product/${post.id}`, { content: raw });
+    if (!entry.conflict.error) throw new Error('The colleague was overwritten.');
   }
   await api('DELETE', `${url}/draft`);
   recorded.products[slug] = entry;

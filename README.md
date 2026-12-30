@@ -2,6 +2,8 @@
 
 Shop owners want better product texts but do not want an AI to change their store unseen. This plugin drafts a description from the product data, shows it next to the current one, and publishes only when a person accepts it.
 
+![A paper description waits under a stamp while a shopkeeper holds the rope](docs/opening.png)
+
 **[Try it in your browser](https://kemalg-u.github.io/woo-description-review/)** · [Open the live shop admin](https://playground.wordpress.net/?blueprint-url=https://kemalg-u.github.io/woo-description-review/blueprint.json) (real WordPress and WooCommerce in WordPress Playground, no sign-up)
 
 ![The review box on the product screen: current text on the left, draft on the right](docs/screenshot.png)
@@ -16,7 +18,7 @@ Portfolio demo with fictional products. No AI model is connected in the demo: dr
 - **Numbers are checked.** A number that is not in the product data gets a warning before you publish.
 - **Problems are said plainly.** Missing product data, a rejected API key, a rate limit, a timeout, or a description that someone else changed meanwhile. In each case the live text stays as it was.
 
-The first link replays answers recorded from a real run of the plugin, so it opens at once. The second link runs the plugin itself.
+The first link is a four-step tour: five shoppers have questions, you generate a description, a mistake is slipped in and caught, and you publish. After that you can try the bad days (no data, a wrong number, a colleague editing the same product) or check a description of your own. It replays answers recorded from a real run of the plugin, so it opens at once. The second link runs the plugin itself.
 
 ## Install
 
@@ -59,4 +61,4 @@ Your brand voice and examples in the instructions, a settings screen, bulk draft
 
 ## License
 
-GPL-2.0-or-later. The demo page uses [Instrument Sans](https://github.com/Instrument/instrument-sans) (SIL OFL 1.1). Not affiliated with WooCommerce or OpenAI.
+GPL-2.0-or-later. The demo page uses [Instrument Sans](https://github.com/Instrument/instrument-sans) and [Instrument Serif](https://github.com/Instrument/instrument-serif) (SIL OFL 1.1). The stamp scene is an AI-generated illustration, directed and cut into layers by hand. Not affiliated with WooCommerce or OpenAI.

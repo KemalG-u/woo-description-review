@@ -3,44 +3,52 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Description review for WooCommerce</title>
-<meta name="description" content="Generate a product description from your WooCommerce data, compare it with the current one, and publish only when you accept it.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%2317352f'/%3E%3Cpath d='M4 8.5l2.5 2.5L12 5' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
-<link rel="preload" href="fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<title>Nothing goes live until you let go: WooCommerce product descriptions</title>
+<meta name="description" content="Try it: turn product data into a description, slip a mistake in, and see it caught before a shopper does. A WooCommerce plugin that publishes only when you accept.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%232b0006'/%3E%3Cpath d='M4 8.5l2.5 2.5L12 5' fill='none' stroke='%23f2c57c' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="review.css">
 <link rel="stylesheet" href="page.css">
 </head>
 <body>
-<header class="top">
-  <div>
-    <h1>New product descriptions, published only when you say so</h1>
-    <p>A WooCommerce plugin that drafts a description from your product data and puts it next to the current one. Your store does not change until you accept.</p>
+<header class="opening">
+  <div class="words">
+    <p class="kicker">WooCommerce product descriptions</p>
+    <h1>Nothing goes live until you let go.</h1>
+    <div id="before">
+      <p class="lead">A new description for your apron is waiting under the stamp. You are the one holding the rope.</p>
+      <div class="buttons"><button type="button" class="solid" id="let-go">Let go of the rope</button><button type="button" class="quiet" data-start>Read it first</button></div>
+    </div>
+    <div id="after" aria-live="polite" hidden>
+      <h2 id="after-title" tabindex="-1">Published. You did not read it, did you?</h2>
+      <p class="lead">It said “Machine wash at 90 C”. The apron is now an excellent fit for a doll.</p>
+      <div class="buttons"><button type="button" class="solid" data-start>Do it properly this time</button><button type="button" class="quiet" id="pull">Pull the stamp back up</button></div>
+    </div>
+    <p class="plain">This plugin writes product descriptions from the data already in your shop. It shows the new text next to the old one, points at numbers that do not match, and publishes only when you say so.</p>
   </div>
-  <div class="open">
-    <a class="cta" id="live" href="https://playground.wordpress.net/?blueprint-url=https://kemalg-u.github.io/woo-description-review/blueprint.json" target="_blank" rel="noopener">Open the live shop admin</a>
-    <p>Real WordPress in your browser. No sign-up. It took 24 seconds to start in our test.</p>
-  </div>
+  <div class="press"><img class="base" src="img/press.webp" width="800" height="790" alt="A paper description sits under a large stamp, hands folded. A tired shopkeeper holds the rope that keeps the stamp up."><div class="fall"><img src="img/stamp.webp" width="320" height="387" alt=""></div></div>
 </header>
 
+<div id="try">
+<section class="guide" id="guide" aria-label="Guided try-out">
+  <div class="guide-art" aria-hidden="true"><div class="press"><img class="base" src="img/press.webp" width="800" height="790" alt=""><div class="fall"><img src="img/stamp.webp" width="320" height="387" alt=""></div></div></div>
+  <div class="guide-words" aria-live="polite">
+    <p class="guide-step"><span data-guide="step">Loading</span><span class="dots" data-guide="dots" aria-hidden="true"></span></p>
+    <h2 data-guide="title" tabindex="-1">Opening the shop…</h2>
+    <p data-guide="text"></p>
+    <div data-guide="extra"></div>
+  </div>
+  <div class="guide-actions" data-guide="actions"></div>
+</section>
 <main>
-  <div class="label" role="note">
-    <strong>Demo, fictional data.</strong>
-    <span>The drafts are recorded output from a real run of the plugin. Editing and publishing are simulated on this page. No AI model is connected.</span>
-  </div>
-
-  <div class="picker" role="group" aria-label="Product">
-    <button type="button" data-slug="linen-apron" aria-pressed="true">Washed Linen Apron</button>
-    <button type="button" data-slug="stoneware-mug" aria-pressed="false">Speckled Stoneware Mug</button>
-    <button type="button" data-slug="desk-tray" aria-pressed="false">Desk Tray, missing data</button>
-  </div>
-
+  <section class="counter" aria-labelledby="score"><h2 id="score" role="status"></h2><ul class="shoppers" id="shoppers"></ul></section>
   <div class="stage">
     <section aria-labelledby="admin-title">
-      <h2 id="admin-title">What the shop manager sees</h2>
+      <h2 id="admin-title">Your side: the review box in WordPress</h2>
       <div id="wdr-app"><p class="loading">Loading the recorded run…</p></div>
     </section>
     <section aria-labelledby="shop-title" class="shop">
-      <h2 id="shop-title">What shoppers see</h2>
+      <h2 id="shop-title">Their side: what shoppers see</h2>
       <article class="product">
         <div class="picture" id="picture" aria-hidden="true"></div>
         <h3 id="product-name"></h3>
@@ -49,23 +57,62 @@
       </article>
     </section>
   </div>
+  <div class="picker" role="group" aria-label="Product">
+    <button type="button" data-slug="linen-apron" aria-pressed="true">Washed Linen Apron</button>
+    <button type="button" data-slug="stoneware-mug" aria-pressed="false">Speckled Stoneware Mug</button>
+    <button type="button" data-slug="desk-tray" aria-pressed="false">Desk Tray, missing data</button>
+  </div>
 
-  <section class="cases" aria-labelledby="cases-title">
-    <h2 id="cases-title">When something goes wrong</h2>
-    <dl>
-      <div><dt>The product has almost no data</dt><dd>No draft is written. The box says what to add. Try the Desk Tray.</dd></div>
-      <div><dt>A number is not in the product data</dt><dd>The box warns you before you publish. In the live shop, type “500 ml” into the mug draft.</dd></div>
-      <div><dt>OpenAI refuses the key, hits a limit or times out</dt><dd>You get a plain message and the live description stays as it was. Tested against a fake API server.</dd></div>
-      <div><dt>Someone else edited the description meanwhile</dt><dd>Accepting stops instead of overwriting their text.</dd></div>
-    </dl>
-  </section>
 </main>
+</div>
+<p class="note"><strong>Demo, fictional shop. No AI model is connected.</strong> The drafts and messages are recorded from a real run of the plugin, which writes with fixed rules in demo mode. Publishing is simulated on this page.</p>
+
+<section class="chapter real" aria-labelledby="real-title">
+  <div><h2 id="real-title">Rather touch the real thing?</h2><p class="intro">This opens a complete WordPress shop inside your browser, with the plugin installed. No sign-up, and nothing you can break. It took 24 seconds to start in our test.</p></div>
+  <a class="solid" id="live" href="https://playground.wordpress.net/?blueprint-url=https://kemalg-u.github.io/woo-description-review/blueprint.json" target="_blank" rel="noopener">Open the real shop</a>
+</section>
+
+<section class="chapter" id="trouble" aria-labelledby="trouble-title">
+  <h2 id="trouble-title">Now give it trouble</h2>
+  <p class="intro">Anyone can write a description on a good day. This is what the plugin says on the bad ones, word for word.</p>
+  <ul class="cases" id="trouble-list"></ul>
+</section>
+
+<section class="chapter" aria-labelledby="follow-title">
+  <h2 id="follow-title">Follow one number through</h2>
+  <p class="intro">From your product data to the shopper, once right and once wrong.</p>
+  <div class="switch" role="group" aria-label="Which case to follow"><button type="button" data-follow="right" aria-pressed="true">Wash at 30 C</button><button type="button" data-follow="wrong" aria-pressed="false">Wash at 90 C</button></div>
+  <ol class="follow" id="follow-list"></ol>
+</section>
+
+<section class="chapter own" aria-labelledby="own-title">
+  <div>
+    <h2 id="own-title">Would they stay in your shop?</h2>
+    <p class="intro"><label for="own">Paste one of your own product descriptions. Five shoppers will read it.</label></p>
+    <textarea id="own" rows="6" spellcheck="false" placeholder="Handmade bag. Great quality. Buy now!"></textarea>
+    <p class="small">A rough check for common English words, not AI. The text stays in this page and is sent nowhere.</p>
+  </div>
+  <div><p class="own-score" id="own-score" role="status"></p><ul class="shoppers tall" id="own-list"></ul></div>
+</section>
+
+<section class="chapter fine" aria-labelledby="fine-title">
+  <h2 id="fine-title">Before you trust it</h2>
+  <details><summary>Does it use AI?</summary><p>Not in this demo. The connection to OpenAI is written and was tested against a fake server, including a rejected key, a limit and a timeout. It has not been run with a real key yet. When connected, it sends the product data shown in the box, plus your draft and your request when you ask for a change.</p></details>
+  <details><summary>What can it not do yet?</summary><ul><li>One product at a time, long description only, in English.</li><li>It checks numbers. A wrong claim made of words gets past it, so reading the draft remains your job.</li><li>It keeps one earlier version, not a full history.</li><li>It was not tested with page builders.</li></ul></details>
+  <details><summary>What would change for my shop?</summary><p>Your tone of voice, your languages, the attributes your shoppers ask about, and a queue for many products, each still waiting for your approval.</p></details>
+</section>
+
+<section class="chapter" aria-labelledby="next-title">
+  <h2 id="next-title">If you want this for your own shop</h2>
+  <ol class="next"><li><b>Pick five products</b><span>The ones that bring the same questions every week. No passwords, no access to your shop.</span></li><li><b>Read five drafts</b><span>You see them next to your current texts and say what sounds wrong. That becomes your tone of voice.</span></li><li><b>Test on a copy</b><span>The plugin is tried on a copy of your shop with your theme. Your live shop comes last, when you say so.</span></li></ol>
+</section>
 
 <footer>
+  <p class="ask-last">Which of your products gets the same question every week? Start by telling me that one.</p>
   <a href="https://github.com/KemalG-u/woo-description-review">Source code and tests on GitHub</a>
   <a href="woo-description-review.zip">Download the plugin (zip)</a>
-  <span>GPL-2.0-or-later. Not affiliated with WooCommerce or OpenAI.</span>
+  <span>Made by KarıncaAI. GPL-2.0-or-later. Not affiliated with WooCommerce or OpenAI. The stamp scene is an AI-generated illustration.</span>
 </footer>
-<script src="replay.js" defer></script>
+<script type="module" src="story.js"></script>
 </body>
 </html>
